@@ -1,0 +1,11 @@
+sku,nome,categoria,fornecedor,custo_unit,preco_venda,lead_time_medio,lead_time_desvio,demanda_base_dia,estoque_atual,mae_erro_medio_pecas,demanda_media_prevista_dia,demanda_total_30d,classe_abc,lt_real_medio,lt_real_desvio,fator_z,stock_seguranca,ponto_pedido_rop,dias_cobertura_atual,status_estoque,qtd_sugerida_compra,valor_ordem_compra
+SKU-002,Filtro de Óleo Motor,Motor,Mann Filter,22.0,49.9,3,0.8,35,140,4.89,40.75,1222,C (Baixo Impacto),2.9565217391304346,0.6652158125711429,1.28,37,158,3.4,REPOR AGORA,1119,24618.0
+SKU-007,Vela de Ignição Iridium,Elétrica,NGK Brasil,45.0,95.0,4,1.0,25,120,4.42,28.71,861,B (Intermédio),3.5434782608695654,1.0264614890027766,1.65,51,153,4.2,REPOR AGORA,792,35640.0
+SKU-010,Lâmpada LED H7 Farol,Elétrica,Philips Auto,55.0,119.0,3,0.7,22,75,4.13,25.56,767,B (Intermédio),3.0217391304347827,0.8297022339981068,1.65,37,115,2.9,REPOR AGORA,729,40095.0
+SKU-001,Pastilha de Freio Dianteira,Freios,Bosch Auto,85.0,165.0,5,1.5,18,110,3.4,20.26,608,A (Crítico),5.239130434782608,1.4785094988414014,2.33,73,180,5.4,REPOR AGORA,571,48535.0
+SKU-004,Correia Dentada,Motor,Continental,60.0,125.0,6,1.5,15,95,3.36,18.66,560,B (Intermédio),5.956521739130435,1.6049440521800191,1.65,52,164,5.1,REPOR AGORA,517,31020.0
+SKU-006,Disco de Freio Ventilado,Freios,Fremax,140.0,270.0,6,1.8,14,80,2.95,15.52,466,A (Crítico),6.130434782608695,1.7205773663017752,2.33,65,161,5.2,REPOR AGORA,451,63140.0
+SKU-005,Bateria 60Ah Selada,Elétrica,Moura Distrib,260.0,450.0,4,1.0,12,30,2.84,14.25,427,A (Crítico),4.239130434782608,1.0579809409897631,2.33,38,99,2.1,CRÍTICO - COMPRAR JÁ,435,113100.0
+SKU-003,Amortecedor Traseiro,Suspensão,Cofap Ind,190.0,340.0,7,2.0,10,45,2.64,11.87,356,A (Crítico),7.521739130434782,2.401287899207262,2.33,69,159,3.8,CRÍTICO - COMPRAR JÁ,380,72200.0
+SKU-008,Kit Embreagem Completo,Transmissão,LuK Sistemas,420.0,780.0,10,3.0,5,22,1.91,6.26,188,A (Crítico),10.478260869565217,2.9343871624793603,2.33,46,112,3.5,CRÍTICO - COMPRAR JÁ,212,89040.0
+SKU-009,Radiador de Água Alumínio,Arrefecimento,Valeo,310.0,590.0,8,2.5,6,35,2.06,6.09,183,A (Crítico),8.369565217391305,2.576463516374281,2.33,40,91,5.7,CRÍTICO - COMPRAR JÁ,188,58280.0

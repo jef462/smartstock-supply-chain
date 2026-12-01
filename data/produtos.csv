@@ -1,0 +1,11 @@
+sku,nome,categoria,fornecedor,custo_unit,preco_venda,lead_time_medio,lead_time_desvio,demanda_base_dia,estoque_atual
+SKU-001,Pastilha de Freio Dianteira,Freios,Bosch Auto,85.0,165.0,5,1.5,18,110
+SKU-002,Filtro de Óleo Motor,Motor,Mann Filter,22.0,49.9,3,0.8,35,140
+SKU-003,Amortecedor Traseiro,Suspensão,Cofap Ind,190.0,340.0,7,2.0,10,45
+SKU-004,Correia Dentada,Motor,Continental,60.0,125.0,6,1.5,15,95
+SKU-005,Bateria 60Ah Selada,Elétrica,Moura Distrib,260.0,450.0,4,1.0,12,30
+SKU-006,Disco de Freio Ventilado,Freios,Fremax,140.0,270.0,6,1.8,14,80
+SKU-007,Vela de Ignição Iridium,Elétrica,NGK Brasil,45.0,95.0,4,1.0,25,120
+SKU-008,Kit Embreagem Completo,Transmissão,LuK Sistemas,420.0,780.0,10,3.0,5,22
+SKU-009,Radiador de Água Alumínio,Arrefecimento,Valeo,310.0,590.0,8,2.5,6,35
+SKU-010,Lâmpada LED H7 Farol,Elétrica,Philips Auto,55.0,119.0,3,0.7,22,75

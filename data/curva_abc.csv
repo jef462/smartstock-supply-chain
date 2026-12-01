@@ -1,0 +1,11 @@
+sku,nome,total_unidades,faturacao_total,pct_acumulado,classe_abc
+SKU-005,Bateria 60Ah Selada,7924,3565800.0,17.07,A (Crítico)
+SKU-008,Kit Embreagem Completo,3404,2655120.0,29.78,A (Crítico)
+SKU-006,Disco de Freio Ventilado,9241,2495070.0,41.73,A (Crítico)
+SKU-009,Radiador de Água Alumínio,3939,2324010.0,52.86,A (Crítico)
+SKU-003,Amortecedor Traseiro,6642,2258280.0,63.67,A (Crítico)
+SKU-001,Pastilha de Freio Dianteira,11590,1912350.0,72.83,A (Crítico)
+SKU-010,Lâmpada LED H7 Farol,14474,1722406.0,81.07,B (Intermédio)
+SKU-007,Vela de Ignição Iridium,16545,1571775.0,88.6,B (Intermédio)
+SKU-004,Correia Dentada,9849,1231125.0,94.49,B (Intermédio)
+SKU-002,Filtro de Óleo Motor,23058,1150594.2,100.0,C (Baixo Impacto)
